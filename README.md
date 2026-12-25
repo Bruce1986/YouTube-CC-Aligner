@@ -4,6 +4,21 @@
 - **Author:** Bruce
 - **Status:** Draft（本 repo 目前只有設計文件、尚無程式碼；下文的架構、API、測試與發布流程皆為規劃）
 
+## 目錄
+
+- [Summary](#summary)
+- [Overview](#overview)
+- [Background](#background)
+- [Goals & Non-Goals](#goals--non-goals)
+- [Alternatives Considered](#alternatives-considered)
+- [Detailed Design](#detailed-design)
+- [Security](#security)
+- [Test Plan](#test-plan)
+- [Rollout / Deployment Plan](#rollout--deployment-plan)
+- [Privacy](#privacy)
+- [Caveats](#caveats)
+- [Work Estimate](#work-estimate)
+
 ## Summary
 這是一個基於 Manifest V3 的瀏覽器擴充套件。旨在解決 YouTube 單頁應用程式（SPA）無法針對單一頻道記憶字幕（CC）設定的痛點。透過注入腳本攔截 YouTube 播放器底層 API，實現「Record & Replay（錄製與重播）」機制，確保觀眾在不同語系的頻道間切換時，能自動載入符合該頻道情境的精準字幕設定。
 
@@ -88,7 +103,7 @@
 
 ## Rollout / Deployment Plan
 1.  **Alpha Release:** 發布至 GitHub Releases，提供 ZIP 檔供開發者以「未封裝擴充功能」載入測試。
-2.  **Public Release:** 提交至 Chrome Web Store 審查，並開源 GitHub Repository。
+2.  **Public Release:** 提交至 Chrome Web Store 審查。GitHub repo 已是公開的，但目前沒有授權條款（LICENSE），發布前要決定並補上。
 
 ## Privacy
 *   **Zero Data Collection:** 本套件將不包含任何 Analytics、追蹤碼或遠端遙測（Telemetry）。使用者的觀看紀錄、頻道偏好與字幕設定 100% 留存在本地硬碟的 Chrome Storage 中。
